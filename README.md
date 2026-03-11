@@ -1,7 +1,7 @@
 quote-file
 ==========
 
-Amusing and inspiring quotes
+Amusing and inspiring quotes... migrated to <https://www.chicks.net/reference/quotes/>
 
 Favorite quotes
 ---------------
